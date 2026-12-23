@@ -1,3 +1,5 @@
+![Garrion banner](assets/banner.png)
+
 # Garrion
 
 平面设计 → 前端学习中
