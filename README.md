@@ -1,4 +1,4 @@
-![Garrion banner](assets/banner.png)
+![Garrion banner](assets/banner.svg)
 
 # Garrion
 
